@@ -140,3 +140,11 @@ La comunicación con la API asegura que los datos se mantengan actualizados, mie
 ## 🌐 GitHub Pages – Demo en Vivo  
 
 👉 [Abrir el proyecto en GitHub Pages](https://david-cardozo.github.io/Proyecto_JavaScript_AlejandroCarrillo_DavidCarrillo/webHTML/inicioLogin.html)
+
+
+
+---
+
+## 🌐 Figma Design 
+
+👉 [Figma](https://www.figma.com/design/IVJ82EBxvLEvMCFGLsjPx7/proyecto-javascript?node-id=0-1&t=pf2jMTIpyFsFcMe6-1)
